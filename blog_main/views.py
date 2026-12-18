@@ -1,5 +1,11 @@
-
 from django.shortcuts import render
+from blogs.models import Category
 
 def home(request):
-    return render(request, 'home.html')
+    category_list = Category.objects.all()
+
+    context = {
+        'category_list': category_list,
+    }
+
+    return render(request, 'home.html', context)
