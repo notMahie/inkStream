@@ -63,7 +63,7 @@
                         </h1>
 
                         <p class="lead my-3">
-                            {{ post.short_description }}
+                            {{ post.short_description|truncatewords:15 }}
                         </p>
 
                         <p class="lead mb-0">
@@ -133,7 +133,7 @@
                                 </small>
 
                                 <p class="card-text">
-                                    {{ post.short_description }}
+                                    {{ post.short_description|truncatewords:15 }}
                                 </p>
 
                             </div>
